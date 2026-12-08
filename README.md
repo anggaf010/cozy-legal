@@ -4,4 +4,4 @@ This static site is intended for a separate public GitHub repository named `cozy
 
 Pages: `index.html`, `privacy-id.html`, `privacy.html`, `terms-id.html`, `terms.html`, and `support.html`.
 
-The public policy describes Cozy's local game-progress storage and the planned mobile AdMob/UMP integration. The mobile app is not released yet. Before release, update the policy if the implemented data flows, retention, audience, or third-party SDKs differ from these disclosures, and align store privacy declarations with the final build.
+The public policy describes Cozy's local game-progress storage and the mobile AdMob/UMP/ATT integration (updated 8 Dec 2026 to present tense). Before release, update the policy if the implemented data flows, retention, audience, or third-party SDKs differ from these disclosures, and align store privacy declarations with the final build.
